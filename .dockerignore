@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+.mypy_cache/
+.git/
+frontend/node_modules/
+data/
