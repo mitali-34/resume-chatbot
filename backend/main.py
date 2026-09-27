@@ -10,6 +10,7 @@ app = FastAPI()
 # React frontend will run on port 5173
 origins = [
     "http://localhost:5173",
+    "http://56.228.41.103:5173",
 ]
 
 app.add_middleware(

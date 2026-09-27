@@ -15,7 +15,7 @@ function App() {
     setAnswer("");
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/ask", {
+      const response = await fetch("http://56.228.41.103:8000/ask", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
